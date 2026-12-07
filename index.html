@@ -10,203 +10,204 @@
 <meta property="og:description" content="Websites that get the phone ringing, for tradespeople in the North of England.">
 <meta property="og:url" content="https://lakesidecollective.co.uk/">
 <meta property="og:type" content="website">
-<meta name="theme-color" content="#14191D">
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%2314191D'/%3E%3Cpath d='M6 19l6-8 4 5 3-3 7 6' stroke='%23EEF2F1' stroke-width='2.2' fill='none' stroke-linejoin='round' stroke-linecap='round'/%3E%3Cpath d='M6 24h20' stroke='%23BFA578' stroke-width='2.2' stroke-linecap='round'/%3E%3C/svg%3E">
+<meta name="theme-color" content="#000000">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%23000'/%3E%3Cpath d='M6 19l6-8 4 5 3-3 7 6' stroke='%23fff' stroke-width='2' fill='none' stroke-linejoin='round' stroke-linecap='round'/%3E%3Cpath d='M6 24h20' stroke='%23fff' stroke-opacity='.45' stroke-width='2' stroke-linecap='round'/%3E%3C/svg%3E">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700;12..96,800&family=Schibsted+Grotesk:wght@400;500;600&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Geist:wght@300;400;500&family=Geist+Mono:wght@400&display=swap" rel="stylesheet">
 <style>
   :root{
-    --slate:#14191D; --slate-2:#1F262B; --tarn:#34444F; --mist:#EFF1F1; --white:#FAFBFA;
-    --gorse:#BFA578; --stone:#6B7872; --rule:#D3DBD8;
-    --display:"Bricolage Grotesque", "Arial Narrow", system-ui, sans-serif;
-    --body:"Schibsted Grotesk", system-ui, -apple-system, "Segoe UI", sans-serif;
-    --wrap:1180px;
+    --bg:#000; --panel:#070707; --line:#1E1E1E; --line-2:#2A2A2A;
+    --text:#F3F3F1; --muted:#8C8C88; --dim:#5E5E5A; --brass:#BFA578;
+    --sans:"Geist", "Helvetica Neue", Helvetica, Arial, sans-serif;
+    --mono:"Geist Mono", ui-monospace, Menlo, monospace;
+    --wrap:1240px;
   }
   *{box-sizing:border-box}
   html{scroll-behavior:smooth}
   @media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
-  body{margin:0;background:var(--mist);color:var(--slate);font:400 1.0625rem/1.65 var(--body);-webkit-font-smoothing:antialiased}
-  img,svg{display:block}
+  body{margin:0;background:var(--bg);color:var(--text);font:400 1.0625rem/1.6 var(--sans);-webkit-font-smoothing:antialiased}
   a{color:inherit}
-  :focus-visible{outline:3px solid var(--gorse);outline-offset:3px;border-radius:4px}
-  .wrap{max-width:var(--wrap);margin:0 auto;padding:0 28px}
-  h1,h2,h3{font-family:var(--display);font-weight:700;margin:0;letter-spacing:-.025em;line-height:1.02}
-  h2{font-size:clamp(2.2rem,4.6vw,3.6rem)}
-  h3{font-size:1.35rem;letter-spacing:-.01em;line-height:1.2}
+  img,svg{display:block}
+  :focus-visible{outline:2px solid var(--text);outline-offset:3px;border-radius:6px}
+  .wrap{max-width:var(--wrap);margin:0 auto;padding:0 32px}
+  h1,h2,h3{font-weight:300;margin:0;letter-spacing:-.035em;line-height:1.02}
+  h2{font-size:clamp(2.4rem,5vw,4rem)}
+  h3{font-size:1.75rem;letter-spacing:-.025em;line-height:1.1}
+  .soft{color:var(--muted)}
   p{margin:0 0 1em}
-  .lede{font-size:1.2rem;line-height:1.55;max-width:34em}
-  .muted{color:var(--stone)}
+  .tag{font:400 .8rem/1 var(--mono);color:var(--muted);letter-spacing:.02em;margin-bottom:26px;display:block}
 
-  .btn{display:inline-flex;align-items:center;gap:10px;font:600 1rem/1 var(--body);text-decoration:none;padding:17px 26px;border-radius:12px;border:0;cursor:pointer;transition:background .2s,color .2s}
-  .btn-gorse{background:var(--gorse);color:var(--slate)}
-  .btn-gorse:hover{background:#CDB68E}
-  .btn-line{color:var(--white);box-shadow:inset 0 0 0 1.5px rgba(238,242,241,.35)}
-  .btn-line:hover{box-shadow:inset 0 0 0 1.5px var(--white)}
+  .pill{display:inline-flex;align-items:center;justify-content:center;gap:8px;font:500 .95rem/1 var(--sans);text-decoration:none;padding:15px 24px;border-radius:999px;border:0;cursor:pointer;transition:background .2s,color .2s,box-shadow .2s}
+  .pill-solid{background:var(--text);color:#000}
+  .pill-solid:hover{background:#fff}
+  .pill-ghost{color:var(--text);box-shadow:inset 0 0 0 1px var(--line-2)}
+  .pill-ghost:hover{box-shadow:inset 0 0 0 1px var(--muted)}
 
   /* header */
-  .top{position:absolute;inset:0 0 auto;z-index:5}
-  .top .wrap{display:flex;align-items:center;justify-content:space-between;height:88px}
-  .mark{display:flex;align-items:center;gap:12px;color:var(--white);text-decoration:none;font:700 1.15rem/1 var(--display);letter-spacing:-.01em}
-  .mark svg{width:34px;height:34px}
-  .top nav{display:flex;gap:34px;align-items:center}
-  .top nav a{color:rgba(238,242,241,.75);text-decoration:none;font-size:.95rem}
-  .top nav a:hover{color:var(--white)}
-  .top nav .btn{padding:12px 18px;font-size:.92rem;color:var(--slate)}
-  .top nav .btn,.mark{white-space:nowrap}
-  @media (max-width:880px){.top nav a:not(.btn){display:none}}
-  @media (max-width:420px){.mark{font-size:1rem;gap:9px}.mark svg{width:28px;height:28px}.top nav .btn{padding:10px 14px;font-size:.85rem}}
+  header{position:sticky;top:0;z-index:20;background:rgba(0,0,0,.82);backdrop-filter:blur(12px);border-bottom:1px solid var(--line)}
+  header .wrap{display:flex;align-items:center;justify-content:space-between;height:76px}
+  .mark{display:flex;align-items:center;gap:11px;text-decoration:none;font:500 1.12rem/1 var(--sans);letter-spacing:-.02em;white-space:nowrap}
+  .mark svg{width:28px;height:28px}
+  nav{display:flex;align-items:center;gap:34px}
+  nav a{text-decoration:none;font-size:.95rem;color:#CFCFCB}
+  nav a:hover{color:#fff}
+  nav .pill{padding:11px 18px;color:#000;white-space:nowrap}
+  @media (max-width:880px){nav a:not(.pill){display:none}}
+  @media (max-width:420px){.mark{font-size:1rem}nav .pill{padding:10px 14px;font-size:.85rem}}
 
   /* hero */
-  .hero{background:var(--slate);color:var(--white);padding:150px 0 0;overflow:hidden;position:relative}
-  .hero-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:40px;align-items:end}
-  .hero h1{font-size:clamp(3rem,7vw,5.6rem);font-weight:800;letter-spacing:-.045em;line-height:.93;margin-bottom:34px}
-  .hero .lede{color:rgba(238,242,241,.78);margin-bottom:38px}
-  .hero-copy{padding-bottom:110px}
-  .ctas{display:flex;gap:14px;flex-wrap:wrap}
-  .terms{margin-top:46px;display:flex;gap:44px;flex-wrap:wrap;font-size:.95rem;color:rgba(238,242,241,.65)}
-  .terms b{display:block;font:700 1.7rem/1.1 var(--display);color:var(--white);letter-spacing:-.02em;margin-bottom:2px}
+  .hero{padding:120px 0 0}
+  .hero h1{font-size:clamp(3rem,7.4vw,6.2rem);max-width:13ch}
+  .hero h1 span{color:var(--dim)}
+  .hero .lede{font-size:1.25rem;line-height:1.5;color:#C9C9C5;max-width:32em;margin:34px 0 40px;font-weight:300}
+  .ctas{display:flex;gap:12px;flex-wrap:wrap}
 
-  /* phone */
-  .stage{position:relative;height:100%;min-height:560px;display:flex;justify-content:center;align-items:flex-end}
-  .fell{position:absolute;left:-30%;right:-40%;bottom:0;height:300px;opacity:.55}
-  .phone{position:relative;width:300px;height:560px;background:#0D1114;border-radius:44px 44px 0 0;padding:12px 12px 0;box-shadow:0 0 0 1.5px #2E373D, 0 40px 80px rgba(0,0,0,.45)}
-  .screen{height:100%;background:var(--white);border-radius:33px 33px 0 0;overflow:hidden;color:var(--slate);position:relative}
-  .notch{position:absolute;top:10px;left:50%;transform:translateX(-50%);width:92px;height:24px;border-radius:20px;background:#0D1114;z-index:3}
-  .site-top{background:#2C3A47;color:#fff;padding:122px 20px 22px}
-  .site-top small{font-size:.68rem;opacity:.8;display:block;margin-bottom:6px}
-  .site-top strong{font:700 1.45rem/1.05 var(--display);letter-spacing:-.02em;display:block;margin-bottom:14px}
-  .call{display:flex;align-items:center;justify-content:center;gap:8px;background:var(--gorse);color:var(--slate);font-weight:600;font-size:.85rem;border-radius:10px;padding:11px}
-  .site-body{padding:16px 20px}
-  .site-body .row{display:flex;justify-content:space-between;font-size:.8rem;padding:10px 0;border-bottom:1px solid #E3E8E6}
-  .site-body .row span:last-child{color:var(--stone)}
-  .stars{display:flex;gap:6px;margin-top:14px}
-  .stars i{flex:1;height:58px;border-radius:8px;background:#E6ECEA}
-  .stars i:nth-child(2){background:#D9DEE2}
-  .toast{position:absolute;top:44px;left:10px;right:10px;z-index:4;background:rgba(23,34,43,.94);color:var(--white);border-radius:16px;padding:12px 14px;display:flex;gap:11px;align-items:flex-start;font-size:.8rem;line-height:1.35;backdrop-filter:blur(8px);
-    animation:drop .7s cubic-bezier(.2,.9,.25,1.15) 1.1s both}
-  .toast .ico{flex:none;width:30px;height:30px;border-radius:8px;background:var(--gorse);display:grid;place-items:center}
-  .toast b{display:block;font-weight:600;margin-bottom:1px}
-  .toast span{color:rgba(238,242,241,.72)}
+  .grid{display:grid;border-top:1px solid var(--line);border-left:1px solid var(--line)}
+  .grid > *{border-right:1px solid var(--line);border-bottom:1px solid var(--line)}
+
+  .showcase{margin-top:90px;grid-template-columns:1fr 1.15fr}
+  .show-copy{padding:48px;display:flex;flex-direction:column;justify-content:space-between;gap:48px;position:relative;overflow:hidden}
+  .show-copy .terms{display:grid;gap:26px}
+  .show-copy .terms div{display:flex;justify-content:space-between;align-items:baseline;gap:20px;border-bottom:1px solid var(--line);padding-bottom:18px}
+  .show-copy .terms b{font:300 2.4rem/1 var(--sans);letter-spacing:-.03em}
+  .show-copy .terms span{color:var(--muted);font-size:.95rem;text-align:right}
+  .show-stage{position:relative;min-height:560px;overflow:hidden;display:flex;justify-content:center;align-items:flex-end;background:var(--panel)}
+  .contours{position:absolute;inset:0;width:100%;height:100%}
+  @media (max-width:900px){.showcase{grid-template-columns:1fr}.show-copy{padding:32px}.show-stage{min-height:470px}}
+
+  .phone{position:relative;width:290px;height:520px;background:#0C0C0C;border-radius:44px 44px 0 0;padding:11px 11px 0;box-shadow:0 0 0 1px #2C2C2C,0 30px 80px rgba(0,0,0,.6)}
+  .screen{height:100%;background:#FAFAF8;border-radius:34px 34px 0 0;overflow:hidden;color:#14191D;position:relative}
+  .notch{position:absolute;top:10px;left:50%;transform:translateX(-50%);width:90px;height:24px;border-radius:20px;background:#0C0C0C;z-index:3}
+  .site-top{background:#22292F;color:#fff;padding:118px 20px 22px}
+  .site-top small{font-size:.68rem;opacity:.75;display:block;margin-bottom:6px}
+  .site-top strong{font:500 1.4rem/1.08 var(--sans);letter-spacing:-.025em;display:block;margin-bottom:14px}
+  .call{display:flex;align-items:center;justify-content:center;gap:8px;background:var(--brass);color:#14191D;font-weight:500;font-size:.85rem;border-radius:999px;padding:11px}
+  .site-body{padding:14px 20px}
+  .site-body .row{display:flex;justify-content:space-between;font-size:.8rem;padding:10px 0;border-bottom:1px solid #E6E6E2}
+  .site-body .row span:last-child{color:#7A7F80}
+  .toast{position:absolute;top:44px;left:10px;right:10px;z-index:4;background:rgba(10,10,10,.92);color:#fff;border-radius:16px;padding:12px 14px;display:flex;gap:11px;align-items:flex-start;font-size:.8rem;line-height:1.35;backdrop-filter:blur(8px);animation:drop .7s cubic-bezier(.2,.9,.25,1.12) 1.1s both}
+  .toast .ico{flex:none;width:30px;height:30px;border-radius:9px;background:#fff;display:grid;place-items:center}
+  .toast b{display:block;font-weight:500;margin-bottom:1px}
+  .toast span{color:#A8A8A4}
   @keyframes drop{from{transform:translateY(-130%);opacity:0}to{transform:none;opacity:1}}
   @media (prefers-reduced-motion:reduce){.toast{animation:none}}
+  @media (max-width:900px){.phone{width:250px;height:440px}}
 
-  @media (max-width:900px){
-    .hero{padding-top:120px}
-    .hero-grid{grid-template-columns:1fr}
-    .hero-copy{padding-bottom:20px}
-    .stage{min-height:430px}
-    .phone{width:250px;height:430px}
-  }
+  /* marquee */
+  .trades{padding:84px 0;overflow:hidden;border-bottom:1px solid var(--line)}
+  .track{display:flex;width:max-content;animation:slide 38s linear infinite}
+  .track span{font:300 clamp(1.8rem,3.4vw,2.6rem)/1 var(--sans);letter-spacing:-.03em;color:#D9D9D5;padding:0 38px;white-space:nowrap;display:flex;align-items:center;gap:76px}
+  .track span::after{content:"";width:7px;height:7px;border-radius:50%;background:var(--line-2);flex:none}
+  @keyframes slide{to{transform:translateX(-50%)}}
+  @media (prefers-reduced-motion:reduce){.track{animation:none}}
 
-  section{padding:120px 0}
+  section.block{padding:130px 0}
+  .head{display:grid;grid-template-columns:1.1fr .9fr;gap:60px;align-items:end;margin-bottom:64px}
+  .head p{color:#BDBDB9;font-size:1.12rem;font-weight:300;margin:0;max-width:30em}
+  @media (max-width:900px){.head{grid-template-columns:1fr;gap:24px}}
 
-  /* why */
-  .why-grid{display:grid;grid-template-columns:.9fr 1.1fr;gap:80px}
-  .why-list{border-top:1.5px solid var(--slate)}
-  .why-list div{display:grid;grid-template-columns:180px 1fr;gap:24px;padding:28px 0;border-bottom:1px solid var(--rule)}
-  .why-list h3{font-size:1.25rem}
-  .why-list p{margin:0;color:var(--stone)}
-  @media (max-width:900px){.why-grid{grid-template-columns:1fr;gap:40px}.why-list div{grid-template-columns:1fr;gap:6px}}
+  /* why cells */
+  .three{grid-template-columns:repeat(3,1fr)}
+  .cell{position:relative;min-height:330px;padding:36px;overflow:hidden;display:flex;flex-direction:column;justify-content:space-between}
+  .cell svg.art{position:absolute;inset:0;width:100%;height:100%;pointer-events:none}
+  .cell h3,.cell p{position:relative}
+  .cell p{color:var(--muted);margin:0;max-width:24em}
+  @media (max-width:900px){.three{grid-template-columns:1fr}.cell{min-height:260px}}
 
   /* pricing */
-  #pricing{background:var(--white)}
-  .price{display:grid;grid-template-columns:1fr 1fr;gap:0;border-radius:24px;overflow:hidden;margin-top:56px;background:var(--slate);color:var(--white)}
-  .price-figure{padding:56px;display:flex;flex-direction:column;justify-content:space-between;gap:40px;background:var(--tarn)}
-  .big{font:800 clamp(4.5rem,9vw,7.5rem)/.85 var(--display);letter-spacing:-.05em}
-  .big sup{font-size:.42em;vertical-align:.95em;margin-right:4px;letter-spacing:0}
-  .then{font:600 1.5rem/1.2 var(--display);letter-spacing:-.01em}
-  .then em{font-style:normal;color:var(--gorse)}
-  .price-list{padding:56px}
-  .price-list ul{list-style:none;margin:0 0 30px;padding:0}
-  .price-list li{padding:13px 0 13px 32px;border-bottom:1px solid rgba(238,242,241,.12);position:relative;color:rgba(238,242,241,.88)}
-  .price-list li::before{content:"";position:absolute;left:2px;top:21px;width:14px;height:8px;border-left:2px solid var(--gorse);border-bottom:2px solid var(--gorse);transform:rotate(-45deg)}
-  .price-list .muted{color:rgba(238,242,241,.6);font-size:.95rem;margin:0}
-  @media (max-width:900px){.price{grid-template-columns:1fr}.price-figure,.price-list{padding:38px}}
+  .price{grid-template-columns:1fr 1fr}
+  .price-left{padding:52px;display:flex;flex-direction:column;justify-content:space-between;gap:60px;background:var(--panel)}
+  .big{font:300 clamp(5rem,11vw,9rem)/.85 var(--sans);letter-spacing:-.06em}
+  .big small{font-size:.3em;letter-spacing:-.01em;color:var(--muted);margin-left:10px}
+  .then{font:300 1.6rem/1.25 var(--sans);letter-spacing:-.02em;margin:0 0 26px}
+  .then span{color:var(--muted)}
+  .price-right{padding:52px}
+  .price-right ul{list-style:none;margin:0;padding:0}
+  .price-right li{display:grid;grid-template-columns:22px 1fr;gap:12px;padding:14px 0;border-bottom:1px solid var(--line);color:#D6D6D2}
+  .price-right li::before{content:"";width:12px;height:12px;margin-top:6px;border:1px solid var(--muted);border-radius:50%}
+  .price-right .note{color:var(--muted);font-size:.92rem;margin:22px 0 0}
+  @media (max-width:900px){.price{grid-template-columns:1fr}.price-left,.price-right{padding:34px}}
 
   /* steps */
-  .steps{display:grid;grid-template-columns:repeat(4,1fr);gap:0;margin-top:60px;counter-reset:s;border-top:1.5px solid var(--slate)}
-  .step{padding:30px 28px 0 0}
-  .step + .step{padding-left:28px;border-left:1px solid var(--rule)}
-  .step::before{counter-increment:s;content:counter(s);display:block;font:800 3.4rem/1 var(--display);color:var(--tarn);letter-spacing:-.04em;margin-bottom:22px}
-  .step h3{margin-bottom:10px}
-  .step p{color:var(--stone);font-size:.98rem;margin:0}
-  @media (max-width:900px){.steps{grid-template-columns:1fr 1fr}.step,.step + .step{padding:30px 20px 20px 0;border-left:0}}
-  @media (max-width:560px){.steps{grid-template-columns:1fr}}
+  .four{grid-template-columns:repeat(4,1fr);counter-reset:s}
+  .step{padding:36px 32px 44px;min-height:280px;display:flex;flex-direction:column}
+  .step::before{counter-increment:s;content:"0" counter(s);font:400 .8rem/1 var(--mono);color:var(--muted);margin-bottom:auto;padding-bottom:70px}
+  .step h3{font-size:1.45rem;margin-bottom:12px}
+  .step p{color:var(--muted);font-size:.97rem;margin:0}
+  @media (max-width:900px){.four{grid-template-columns:1fr 1fr}.step{min-height:0}.step::before{padding-bottom:40px}}
+  @media (max-width:560px){.four{grid-template-columns:1fr}}
 
   /* work */
-  #work{background:var(--slate);color:var(--white)}
-  #work .lede{color:rgba(238,242,241,.72)}
-  .work-head{display:flex;justify-content:space-between;align-items:end;gap:40px;flex-wrap:wrap}
-  .shots{display:grid;grid-template-columns:repeat(3,1fr);gap:26px;margin-top:56px}
-  @media (max-width:900px){.shots{grid-template-columns:1fr}}
-  .shot figure{margin:0}
-  .frame{border-radius:14px;overflow:hidden;background:#fff;aspect-ratio:4/3.2;display:flex;flex-direction:column}
-  .frame .bar{height:26px;background:#DDE4E1;display:flex;align-items:center;padding:0 12px;gap:5px}
-  .frame .bar i{width:7px;height:7px;border-radius:50%;background:#B6C1BD}
-  .frame .head{padding:18px 18px 16px;color:#fff}
-  .frame .head b{display:block;font:700 1.15rem/1.1 var(--display);letter-spacing:-.015em}
-  .frame .head span{font-size:.72rem;opacity:.85}
-  .frame .head .pill{display:inline-block;margin-top:10px;font-size:.68rem;font-weight:600;padding:5px 10px;border-radius:6px;background:#fff}
-  .frame .tiles{flex:1;display:grid;grid-template-columns:2fr 1fr;grid-template-rows:1fr 1fr;gap:7px;padding:10px}
+  .work{grid-template-columns:repeat(3,1fr)}
+  .shot{padding:28px 28px 34px}
+  .frame{border-radius:12px;overflow:hidden;background:#fff;aspect-ratio:4/3.1;display:flex;flex-direction:column;margin-bottom:26px}
+  .frame .bar{height:24px;background:#E4E4E0;display:flex;align-items:center;padding:0 11px;gap:5px}
+  .frame .bar i{width:7px;height:7px;border-radius:50%;background:#BDBDB8}
+  .frame .top{padding:16px 16px 14px;color:#fff}
+  .frame .top b{display:block;font:500 1.05rem/1.1 var(--sans);letter-spacing:-.02em}
+  .frame .top span{font-size:.7rem;opacity:.8}
+  .frame .top em{display:inline-block;font-style:normal;margin-top:9px;font-size:.66rem;font-weight:500;padding:5px 11px;border-radius:999px;background:#fff}
+  .frame .tiles{flex:1;display:grid;grid-template-columns:2fr 1fr;grid-template-rows:1fr 1fr;gap:7px;padding:9px}
   .frame .tiles div{border-radius:6px}
   .frame .tiles div:first-child{grid-row:span 2}
-  .shot figcaption{padding-top:18px}
-  .shot h3{color:var(--white);margin-bottom:6px}
-  .shot p{color:rgba(238,242,241,.65);font-size:.95rem;margin:0}
-  .note{font-size:.88rem;color:rgba(238,242,241,.55);margin-top:40px}
+  .shot h3{font-size:1.35rem;margin-bottom:8px}
+  .shot p{color:var(--muted);font-size:.95rem;margin:0}
+  .fine{font-size:.88rem;color:var(--dim);margin-top:28px}
+  @media (max-width:900px){.work{grid-template-columns:1fr}}
 
   /* about */
-  .about{display:grid;grid-template-columns:1.1fr .9fr;gap:90px;align-items:start}
-  .about p{font-size:1.1rem}
-  .promise{border-left:3px solid var(--gorse);padding:6px 0 6px 32px}
-  .promise h3{margin-bottom:18px}
-  .promise ul{list-style:none;padding:0;margin:0}
-  .promise li{padding:9px 0;border-bottom:1px solid var(--rule)}
-  .promise li:last-child{border-bottom:0}
-  @media (max-width:900px){.about{grid-template-columns:1fr;gap:50px}}
+  .about{grid-template-columns:1.2fr .8fr}
+  .about > div{padding:48px}
+  .about p{color:#C4C4C0;font-size:1.08rem;font-weight:300}
+  .about ul{list-style:none;margin:0;padding:0}
+  .about li{padding:14px 0;border-bottom:1px solid var(--line);color:#D6D6D2}
+  .about li:last-child{border-bottom:0}
+  @media (max-width:900px){.about{grid-template-columns:1fr}.about > div{padding:32px}}
 
   /* faq */
-  #faq{padding-top:0}
-  .faq{display:grid;grid-template-columns:.8fr 1.2fr;gap:80px}
-  details{border-bottom:1px solid var(--rule)}
-  details:first-of-type{border-top:1.5px solid var(--slate)}
-  summary{cursor:pointer;list-style:none;display:flex;justify-content:space-between;gap:24px;padding:24px 0;font:600 1.12rem/1.35 var(--body)}
+  .faq{display:grid;grid-template-columns:.8fr 1.2fr;gap:60px}
+  details{border-bottom:1px solid var(--line)}
+  details:first-of-type{border-top:1px solid var(--line)}
+  summary{cursor:pointer;list-style:none;display:flex;justify-content:space-between;gap:24px;padding:26px 0;font:400 1.15rem/1.35 var(--sans);letter-spacing:-.01em}
   summary::-webkit-details-marker{display:none}
-  summary::after{content:"";flex:none;width:12px;height:12px;margin-top:6px;border-right:2px solid var(--tarn);border-bottom:2px solid var(--tarn);transform:rotate(45deg);transition:transform .2s}
-  details[open] summary::after{transform:rotate(-135deg)}
-  details p{color:var(--stone);margin:-6px 0 24px;max-width:36em}
+  summary::after{content:"+";font:300 1.6rem/1 var(--sans);color:var(--muted);transition:transform .2s}
+  details[open] summary::after{transform:rotate(45deg)}
+  details p{color:var(--muted);margin:-8px 0 26px;max-width:36em}
   @media (max-width:900px){.faq{grid-template-columns:1fr;gap:30px}}
 
   /* contact */
-  #contact{background:var(--tarn);color:var(--white)}
-  .contact{display:grid;grid-template-columns:.9fr 1.1fr;gap:80px;align-items:start}
-  .contact .lede{color:rgba(238,242,241,.85)}
-  .contact-meta{margin-top:40px;display:grid;gap:18px;font-size:.98rem}
-  .contact-meta div span{display:block;color:rgba(238,242,241,.6);font-size:.85rem}
-  .contact-meta a{color:var(--white);font-weight:600;text-decoration-color:var(--gorse);text-underline-offset:4px}
-  form{background:var(--white);color:var(--slate);border-radius:22px;padding:40px;display:grid;gap:18px}
-  label{display:grid;gap:7px;font-weight:600;font-size:.9rem}
-  input,select,textarea{font:400 1rem/1.4 var(--body);color:var(--slate);padding:13px 15px;border:1.5px solid var(--rule);border-radius:10px;background:#fff;width:100%}
-  input:focus,select:focus,textarea:focus{outline:none;border-color:var(--tarn);box-shadow:0 0 0 3px rgba(52,68,79,.2)}
+  .contact{grid-template-columns:.9fr 1.1fr}
+  .contact > div{padding:52px}
+  .contact .lede{color:#C4C4C0;font-size:1.12rem;font-weight:300;margin:28px 0 44px}
+  .meta{display:grid;gap:22px}
+  .meta span{display:block;font:400 .78rem/1.4 var(--mono);color:var(--muted);margin-bottom:4px}
+  .meta a{text-decoration:none;border-bottom:1px solid var(--line-2)}
+  .meta a:hover{border-color:var(--text)}
+  form{display:grid;gap:18px;background:var(--panel)}
+  label{display:grid;gap:8px;font:400 .85rem/1.2 var(--sans);color:#BDBDB9}
+  input,select,textarea{font:400 1rem/1.4 var(--sans);color:var(--text);padding:14px 16px;border:1px solid var(--line-2);border-radius:12px;background:#000;width:100%}
+  select{appearance:none;background-image:linear-gradient(45deg,transparent 50%,#8C8C88 50%),linear-gradient(135deg,#8C8C88 50%,transparent 50%);background-position:calc(100% - 20px) 50%,calc(100% - 15px) 50%;background-size:5px 5px;background-repeat:no-repeat}
+  input:focus,select:focus,textarea:focus{outline:none;border-color:var(--muted)}
+  ::placeholder{color:var(--dim)}
   .two{display:grid;grid-template-columns:1fr 1fr;gap:18px}
-  @media (max-width:560px){.two{grid-template-columns:1fr}form{padding:26px}}
-  form .btn{justify-content:center;width:100%}
+  form .pill{width:100%;margin-top:6px}
   .hp{position:absolute;left:-9999px}
-  #form-status{margin:0;font-weight:600;font-size:.95rem}
-  @media (max-width:900px){.contact{grid-template-columns:1fr;gap:44px}}
+  #form-status{margin:0;font-size:.95rem}
+  @media (max-width:900px){.contact{grid-template-columns:1fr}.contact > div{padding:32px}}
+  @media (max-width:560px){.two{grid-template-columns:1fr}}
 
-  footer{background:var(--slate);color:rgba(238,242,241,.6);padding:44px 0;font-size:.9rem}
-  footer .wrap{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap;align-items:center}
-  footer a{color:rgba(238,242,241,.85)}
+  footer{border-top:1px solid var(--line);padding:40px 0 48px;color:var(--muted);font-size:.9rem}
+  footer .wrap{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap}
+  footer a{text-decoration:none;color:#CFCFCB}
 </style>
 </head>
 <body>
 
-<header class="top">
+<header>
   <div class="wrap">
     <a class="mark" href="#top">
-      <svg viewBox="0 0 32 32" aria-hidden="true"><rect width="32" height="32" rx="8" fill="#34444F"/><path d="M6 19l6-8 4 5 3-3 7 6" stroke="#EEF2F1" stroke-width="2.2" fill="none" stroke-linejoin="round" stroke-linecap="round"/><path d="M6 24h20" stroke="#BFA578" stroke-width="2.2" stroke-linecap="round"/></svg>
+      <svg viewBox="0 0 32 32" aria-hidden="true"><rect x=".5" y=".5" width="31" height="31" rx="8" fill="#000" stroke="#2A2A2A"/><path d="M6 19l6-8 4 5 3-3 7 6" stroke="#fff" stroke-width="1.8" fill="none" stroke-linejoin="round" stroke-linecap="round"/><path d="M6 24h20" stroke="#fff" stroke-opacity=".4" stroke-width="1.8" stroke-linecap="round"/></svg>
       The Lakeside Collective
     </a>
     <nav aria-label="Main">
@@ -214,110 +215,151 @@
       <a href="#how">How it works</a>
       <a href="#work">Our work</a>
       <a href="#about">About</a>
-      <a class="btn btn-gorse" href="#contact">Get a quote</a>
+      <a class="pill pill-solid" href="#contact">Get a quote</a>
     </nav>
   </div>
 </header>
 
 <main id="top">
   <section class="hero">
-    <div class="wrap hero-grid">
-      <div class="hero-copy">
-        <h1>Websites that get the phone ringing.</h1>
-        <p class="lede">We build fast, mobile-friendly websites for plumbers, electricians, landscapers, joiners and cleaners across the North, so local customers find you, trust you and get in touch.</p>
-        <div class="ctas">
-          <a class="btn btn-gorse" href="#contact">Get your website</a>
-          <a class="btn btn-line" href="#pricing">See pricing</a>
-        </div>
-        <div class="terms">
-          <div><b>£450</b>one-off setup</div>
-          <div><b>£20 a month</b>hosting, updates and edits</div>
-          <div><b>No contract</b>one month's notice</div>
-        </div>
+    <div class="wrap">
+      <span class="tag">Web studio for trades in the North of England</span>
+      <h1>Websites that get the phone <span>ringing.</span></h1>
+      <p class="lede">Fast, mobile-friendly websites for plumbers, electricians, landscapers, joiners and cleaners, so local customers find you, trust you and get in touch.</p>
+      <div class="ctas">
+        <a class="pill pill-solid" href="#contact">Get your website</a>
+        <a class="pill pill-ghost" href="#pricing">See pricing</a>
       </div>
 
-      <div class="stage" aria-hidden="true">
-        <svg class="fell" viewBox="0 0 800 300" preserveAspectRatio="none">
-          <path d="M0 300 L0 190 L120 120 L210 165 L330 60 L430 140 L520 95 L640 170 L800 110 L800 300Z" fill="#1F262B"/>
-          <path d="M0 300 L0 240 L160 200 L300 232 L460 180 L620 226 L800 196 L800 300Z" fill="#34444F" opacity=".7"/>
-        </svg>
-        <div class="phone">
-          <div class="screen">
-            <div class="notch"></div>
-            <div class="toast">
-              <div class="ico"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#14191D" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 4h16v12H5.2L4 17.2V4z"/></svg></div>
-              <div><b>New enquiry</b><span>Boiler service in Kendal. Free Thursday?</span></div>
-            </div>
-            <div class="site-top">
-              <small>Gas Safe registered</small>
-              <strong>Pennine Plumbing &amp; Heating</strong>
-              <div class="call">
-                <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="#14191D" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1.9.4 1.8.7 2.7a2 2 0 0 1-.5 2.1L8 9.8a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.7.7a2 2 0 0 1 1.7 2z"/></svg>
-                Tap to call
+      <div class="grid showcase">
+        <div class="show-copy">
+          <p style="font-size:1.15rem;font-weight:300;color:#C9C9C5;max-width:24em;margin:0">One simple price for a site that's built for you and looked after for you.</p>
+          <div class="terms">
+            <div><b>£450</b><span>one-off setup</span></div>
+            <div><b>£20</b><span>a month for hosting, updates and edits</span></div>
+            <div style="border-bottom:0;padding-bottom:0"><b>1 month</b><span>notice to leave, no long contract</span></div>
+          </div>
+        </div>
+        <div class="show-stage" aria-hidden="true">
+          <svg class="contours" viewBox="0 0 600 560" preserveAspectRatio="xMidYMid slice" fill="none" stroke="#fff">
+            <g stroke-opacity=".09" stroke-width="1">
+              <path d="M-20 470 C80 400 160 430 240 380 S420 300 620 340"/>
+              <path d="M-20 440 C80 370 170 400 250 345 S430 265 620 305"/>
+              <path d="M-20 410 C90 340 180 370 260 310 S440 230 620 270"/>
+              <path d="M-20 380 C100 310 190 340 270 275 S450 195 620 235"/>
+              <path d="M-20 350 C110 280 200 310 280 240 S460 160 620 200"/>
+              <path d="M-20 320 C120 250 210 280 290 205 S470 125 620 165"/>
+              <path d="M-20 290 C130 220 220 250 300 170 S480 90 620 130"/>
+              <path d="M-20 260 C140 190 230 220 310 135 S490 55 620 95"/>
+              <path d="M-20 230 C150 160 240 190 320 100 S500 20 620 60"/>
+              <path d="M-20 200 C160 130 250 160 330 65 S510 -15 620 25"/>
+            </g>
+            <g stroke-opacity=".05"><path d="M0 500 H600 M0 530 H600"/></g>
+          </svg>
+          <div class="phone">
+            <div class="screen">
+              <div class="notch"></div>
+              <div class="toast">
+                <div class="ico"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="#000" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 4h16v12H5.2L4 17.2V4z"/></svg></div>
+                <div><b>New enquiry</b><span>Boiler service in Kendal. Free Thursday?</span></div>
+              </div>
+              <div class="site-top">
+                <small>Gas Safe registered</small>
+                <strong>Pennine Plumbing &amp; Heating</strong>
+                <div class="call">
+                  <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="#14191D" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1.9.4 1.8.7 2.7a2 2 0 0 1-.5 2.1L8 9.8a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.7.7a2 2 0 0 1 1.7 2z"/></svg>
+                  Tap to call
+                </div>
+              </div>
+              <div class="site-body">
+                <div class="row"><span>Boiler repairs</span><span>Same week</span></div>
+                <div class="row"><span>Bathroom fitting</span><span>Free quote</span></div>
+                <div class="row"><span>Areas covered</span><span>Cumbria</span></div>
               </div>
             </div>
-            <div class="site-body">
-              <div class="row"><span>Boiler repairs</span><span>Same week</span></div>
-              <div class="row"><span>Bathroom fitting</span><span>Free quote</span></div>
-              <div class="row"><span>Areas covered</span><span>Cumbria</span></div>
-              <div class="stars"><i></i><i></i><i></i></div>
-            </div>
           </div>
         </div>
       </div>
     </div>
   </section>
 
-  <section id="why">
-    <div class="wrap why-grid">
-      <div>
-        <h2>Most jobs start with a search on a phone.</h2>
-        <p class="lede muted" style="margin-top:26px">Someone needs a boiler fixed or a fence put up. They search, compare a few names, and ring the one that looks most trustworthy. If you've no website, or one that's slow and dated, that call goes elsewhere.</p>
-      </div>
-      <div class="why-list">
-        <div><h3>Found locally</h3><p>Pages built around what you do and the towns you cover, so search engines understand where to show you.</p></div>
-        <div><h3>Trusted on sight</h3><p>Your real work, your services and your accreditations, laid out clearly so customers feel confident ringing.</p></div>
-        <div><h3>Easy to contact</h3><p>A tap-to-call button, a short enquiry form and your hours up front. Fewer steps between a search and a booked job.</p></div>
-      </div>
+  <div class="trades" aria-label="Trades we build websites for">
+    <div class="track" aria-hidden="true">
+      <span>Plumbers</span><span>Electricians</span><span>Landscapers</span><span>Joiners</span><span>Cleaners</span><span>Builders</span><span>Roofers</span><span>Decorators</span>
+      <span>Plumbers</span><span>Electricians</span><span>Landscapers</span><span>Joiners</span><span>Cleaners</span><span>Builders</span><span>Roofers</span><span>Decorators</span>
     </div>
-  </section>
+  </div>
 
-  <section id="pricing">
+  <section class="block" id="why">
     <div class="wrap">
-      <h2>One price, and nothing hidden.</h2>
-      <p class="lede muted" style="margin-top:22px">Everything you need to get online and stay online. You never have to touch the technical side.</p>
-      <div class="price">
-        <div class="price-figure">
+      <div class="head">
+        <h2>Most jobs start with a search <span class="soft">on a phone.</span></h2>
+        <p>Someone needs a boiler fixed or a fence put up. They search, compare a few names and ring the one that looks most trustworthy. Without a good website, that call goes elsewhere.</p>
+      </div>
+      <div class="grid three">
+        <div class="cell">
+          <svg class="art" viewBox="0 0 400 330" preserveAspectRatio="none" fill="none" stroke="#fff" stroke-opacity=".08">
+            <circle cx="330" cy="260" r="30"/><circle cx="330" cy="260" r="60"/><circle cx="330" cy="260" r="90"/><circle cx="330" cy="260" r="120"/><circle cx="330" cy="260" r="150"/><circle cx="330" cy="260" r="180"/>
+          </svg>
+          <h3>Found locally</h3>
+          <p>Pages built around what you do and the towns you cover, so search engines know where to show you.</p>
+        </div>
+        <div class="cell">
+          <svg class="art" viewBox="0 0 400 330" preserveAspectRatio="none" fill="none" stroke="#fff" stroke-opacity=".08">
+            <path d="M200 330 L0 120 M200 330 L40 80 M200 330 L80 50 M200 330 L120 30 M200 330 L160 20 M200 330 L200 18 M200 330 L240 20 M200 330 L280 30 M200 330 L320 50 M200 330 L360 80 M200 330 L400 120"/>
+          </svg>
+          <h3>Trusted on sight</h3>
+          <p>Your real work, your services and your accreditations, laid out clearly so customers feel confident ringing.</p>
+        </div>
+        <div class="cell">
+          <svg class="art" viewBox="0 0 400 330" preserveAspectRatio="none" fill="none" stroke="#fff" stroke-opacity=".08">
+            <rect x="250" y="180" width="150" height="150"/><rect x="220" y="150" width="180" height="180"/><rect x="190" y="120" width="210" height="210"/><rect x="160" y="90" width="240" height="240"/><rect x="130" y="60" width="270" height="270"/>
+          </svg>
+          <h3>Easy to contact</h3>
+          <p>A tap-to-call button, a short enquiry form and your hours up front. Fewer steps between a search and a booked job.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="block" id="pricing" style="padding-top:0">
+    <div class="wrap">
+      <div class="head">
+        <h2>One price. <span class="soft">Nothing hidden.</span></h2>
+        <p>Everything you need to get online and stay online. You never have to touch the technical side.</p>
+      </div>
+      <div class="grid price">
+        <div class="price-left">
+          <div class="big">£450<small>setup</small></div>
           <div>
-            <div class="big"><sup>£</sup>450</div>
-            <p style="margin:12px 0 0;color:rgba(238,242,241,.75)">one-off setup</p>
-          </div>
-          <div>
-            <p class="then">then <em>£20 a month</em> for hosting, security, updates and your edits.</p>
-            <a class="btn btn-gorse" href="#contact" style="margin-top:14px">Start your website</a>
+            <p class="then">then £20 a month <span>for hosting, security, updates and your edits.</span></p>
+            <a class="pill pill-solid" href="#contact">Start your website</a>
           </div>
         </div>
-        <div class="price-list">
+        <div class="price-right">
           <ul>
             <li>Custom design built around your trade and your area</li>
             <li>Works properly on phones, tablets and computers</li>
             <li>Services, areas covered, gallery and contact pages</li>
             <li>Tap-to-call button and an enquiry form sent to your inbox</li>
             <li>On your own web address, which we can help you choose</li>
-            <li>Local search setup, plus help with your Google Business Profile</li>
+            <li>Local search setup and help with your Google Business Profile</li>
             <li>Hosting, security certificate and backups</li>
             <li>Changes to text, photos and prices whenever you need them</li>
           </ul>
-          <p class="muted">No long contract. Leave whenever you like with a month's notice.</p>
+          <p class="note">No long contract. Leave whenever you like with a month's notice.</p>
         </div>
       </div>
     </div>
   </section>
 
-  <section id="how">
+  <section class="block" id="how" style="padding-top:0">
     <div class="wrap">
-      <h2>Live in days, not months.</h2>
-      <div class="steps">
+      <div class="head">
+        <h2>Live in days, <span class="soft">not months.</span></h2>
+        <p>Four simple steps, and you only have to do the first two.</p>
+      </div>
+      <div class="grid four">
         <div class="step"><h3>Have a quick chat</h3><p>Tell us about your business, the work you want more of and the areas you cover.</p></div>
         <div class="step"><h3>Send a few photos</h3><p>Your logo if you have one, some pictures of your work and your services. We write the rest.</p></div>
         <div class="step"><h3>Review your draft</h3><p>You get a preview link and ask for changes until you're happy with it.</p></div>
@@ -326,62 +368,64 @@
     </div>
   </section>
 
-  <section id="work">
+  <section class="block" id="work" style="padding-top:0">
     <div class="wrap">
-      <div class="work-head">
-        <h2>The kind of site we build.</h2>
-        <p class="lede" style="margin:0;max-width:26em">These are concept designs for made-up businesses, to show the style and layout you can expect.</p>
+      <div class="head">
+        <h2>The kind of site <span class="soft">we build.</span></h2>
+        <p>Concept designs for made-up businesses, to show the style and layout you can expect.</p>
       </div>
-      <div class="shots">
-        <figure class="shot">
+      <div class="grid work">
+        <figure class="shot" style="margin:0">
           <div class="frame"><div class="bar"><i></i><i></i><i></i></div>
-            <div class="head" style="background:#2C3A47"><b>Pennine Plumbing &amp; Heating</b><span>Boilers, bathrooms and emergency call-outs</span><br><span class="pill" style="color:#2C3A47">Call now</span></div>
+            <div class="top" style="background:#2C3A47"><b>Pennine Plumbing &amp; Heating</b><span>Boilers, bathrooms and emergency call-outs</span><br><em style="color:#2C3A47">Call now</em></div>
             <div class="tiles"><div style="background:#DEE2E5"></div><div style="background:#BFA578"></div><div style="background:#EEF0F1"></div></div>
           </div>
           <figcaption><h3>Plumber and heating engineer</h3><p>Emergency number up top, services by type, Gas Safe details and the towns covered.</p></figcaption>
         </figure>
-        <figure class="shot">
+        <figure class="shot" style="margin:0">
           <div class="frame"><div class="bar"><i></i><i></i><i></i></div>
-            <div class="head" style="background:#3B463A"><b>Dales Garden Landscapes</b><span>Patios, fencing, lawns and garden design</span><br><span class="pill" style="color:#3B463A">Free quote</span></div>
+            <div class="top" style="background:#3B463A"><b>Dales Garden Landscapes</b><span>Patios, fencing, lawns and garden design</span><br><em style="color:#3B463A">Free quote</em></div>
             <div class="tiles"><div style="background:#B7BEB1"></div><div style="background:#E2DED5"></div><div style="background:#D3D8CF"></div></div>
           </div>
           <figcaption><h3>Landscaper</h3><p>A photo-led gallery of finished gardens, before-and-after shots and a quote request form.</p></figcaption>
         </figure>
-        <figure class="shot">
+        <figure class="shot" style="margin:0">
           <div class="frame"><div class="bar"><i></i><i></i><i></i></div>
-            <div class="head" style="background:#262A2D"><b>Ridgeway Electrical</b><span>Rewires, EV chargers and testing</span><br><span class="pill" style="color:#262A2D">Book a job</span></div>
+            <div class="top" style="background:#262A2D"><b>Ridgeway Electrical</b><span>Rewires, EV chargers and testing</span><br><em style="color:#262A2D">Book a job</em></div>
             <div class="tiles"><div style="background:#E9E7E3"></div><div style="background:#BFA578"></div><div style="background:#D6D3CD"></div></div>
           </div>
           <figcaption><h3>Electrician</h3><p>A clear services list, accreditation badges and a simple booking form for home and business work.</p></figcaption>
         </figure>
       </div>
-      <p class="note">Real client sites will appear here as they go live.</p>
+      <p class="fine">Real client sites will appear here as they go live.</p>
     </div>
   </section>
 
-  <section id="about">
-    <div class="wrap about">
-      <div>
-        <h2>Small, local and straight-talking.</h2>
-        <p style="margin-top:28px">The Lakeside Collective is a small web studio in the North of England that works only with trades and local service businesses. You're on site all day and don't want to learn website software, so we handle all of it.</p>
-        <p class="muted">We use modern tools to build quickly, which keeps prices fair. Every site is still checked, written and finished by a person, and you deal with the same person from start to finish.</p>
-      </div>
-      <div class="promise">
-        <h3>What you can count on</h3>
-        <ul>
-          <li>Plain English, no jargon</li>
-          <li>Nothing goes live without your say-so</li>
-          <li>Real photos and real reviews, never made-up ones</li>
-          <li>You own your web address and your content</li>
-          <li>No long contract</li>
-        </ul>
+  <section class="block" id="about" style="padding-top:0">
+    <div class="wrap">
+      <div class="grid about">
+        <div>
+          <h2>Small, local <span class="soft">and straight-talking.</span></h2>
+          <p style="margin-top:32px">The Lakeside Collective is a small web studio in the North of England that works only with trades and local service businesses. You're on site all day and don't want to learn website software, so we handle all of it.</p>
+          <p class="soft" style="margin:0">We use modern tools to build quickly, which keeps prices fair. Every site is still checked, written and finished by a person, and you deal with the same person from start to finish.</p>
+        </div>
+        <div>
+          <span class="tag">What you can count on</span>
+          <ul>
+            <li>Plain English, no jargon</li>
+            <li>Nothing goes live without your say-so</li>
+            <li>Real photos and real reviews, never made-up ones</li>
+            <li>You own your web address and your content</li>
+            <li>No long contract</li>
+          </ul>
+        </div>
       </div>
     </div>
   </section>
 
-  <section id="faq">
+  <section class="block" id="faq" style="padding-top:0">
     <div class="wrap faq">
-      <h2>Good to know.</h2>
+      <h2>Good <span class="soft">to know.</span></h2>
       <div>
         <details><summary>How long does it take?</summary><p>Most sites are ready to review within a week of us getting your photos and details. Once you approve it, going live usually takes a day or two.</p></details>
         <details><summary>I don't have a logo or good photos. Is that a problem?</summary><p>Not at all. We can make a simple text logo, and we'll show you how to take decent photos of your jobs on your phone.</p></details>
@@ -392,41 +436,43 @@
     </div>
   </section>
 
-  <section id="contact">
-    <div class="wrap contact">
-      <div>
-        <h2>Let's get you online.</h2>
-        <p class="lede" style="margin-top:24px">Tell us a bit about your business. We'll reply within one working day with a few ideas and next steps, with no obligation.</p>
-        <div class="contact-meta">
-          <div><span>Email</span><a href="mailto:hello@lakesidecollective.co.uk">hello@lakesidecollective.co.uk</a></div>
-          <div><span>Where we work</span>Trades right across the North of England, from the Lakes to the coast. In person, over the phone or online.</div>
+  <section class="block" id="contact" style="padding-top:0">
+    <div class="wrap">
+      <div class="grid contact">
+        <div>
+          <h2>Let's get you <span class="soft">online.</span></h2>
+          <p class="lede">Tell us a bit about your business. We'll reply within one working day with a few ideas and next steps, with no obligation.</p>
+          <div class="meta">
+            <div><span>Email</span><a href="mailto:hello@lakesidecollective.co.uk">hello@lakesidecollective.co.uk</a></div>
+            <div><span>Where we work</span>Trades right across the North of England, from the Lakes to the coast. In person, over the phone or online.</div>
+          </div>
         </div>
+        <form id="enquiry" action="https://formspree.io/f/xaejnwjl" method="POST" style="padding:52px">
+          <div class="two">
+            <label>Your name<input name="name" required autocomplete="name"></label>
+            <label>Business name<input name="business" autocomplete="organization"></label>
+          </div>
+          <div class="two">
+            <label>Email<input type="email" name="email" required autocomplete="email"></label>
+            <label>Phone<input type="tel" name="phone" autocomplete="tel"></label>
+          </div>
+          <div class="two">
+            <label>Your trade
+              <select name="trade">
+                <option>Plumber or heating engineer</option><option>Electrician</option><option>Landscaper or gardener</option>
+                <option>Joiner or carpenter</option><option>Cleaner</option><option>Builder</option><option>Something else</option>
+              </select>
+            </label>
+            <label>Current website
+              <select name="has_website"><option>No website yet</option><option>Have one, needs work</option><option>Just a Facebook page</option></select>
+            </label>
+          </div>
+          <label>Anything else<textarea name="message" rows="4" placeholder="Areas you cover, the work you'd like more of"></textarea></label>
+          <input type="text" name="_gotcha" class="hp" tabindex="-1" autocomplete="off" aria-hidden="true">
+          <button class="pill pill-solid" type="submit">Send enquiry</button>
+          <p id="form-status" role="status"></p>
+        </form>
       </div>
-      <form id="enquiry" action="https://formspree.io/f/xaejnwjl" method="POST">
-        <div class="two">
-          <label>Your name<input name="name" required autocomplete="name"></label>
-          <label>Business name<input name="business" autocomplete="organization"></label>
-        </div>
-        <div class="two">
-          <label>Email<input type="email" name="email" required autocomplete="email"></label>
-          <label>Phone<input type="tel" name="phone" autocomplete="tel"></label>
-        </div>
-        <div class="two">
-          <label>Your trade
-            <select name="trade">
-              <option>Plumber or heating engineer</option><option>Electrician</option><option>Landscaper or gardener</option>
-              <option>Joiner or carpenter</option><option>Cleaner</option><option>Builder</option><option>Something else</option>
-            </select>
-          </label>
-          <label>Current website
-            <select name="has_website"><option>No website yet</option><option>Have one, needs work</option><option>Just a Facebook page</option></select>
-          </label>
-        </div>
-        <label>Anything else<textarea name="message" rows="4" placeholder="Areas you cover, the work you'd like more of"></textarea></label>
-        <input type="text" name="_gotcha" class="hp" tabindex="-1" autocomplete="off" aria-hidden="true">
-        <button class="btn btn-gorse" type="submit">Send enquiry</button>
-        <p id="form-status" role="status"></p>
-      </form>
     </div>
   </section>
 </main>
@@ -444,13 +490,13 @@
   const status = document.getElementById('form-status');
   form.addEventListener('submit', async (e) => {
     e.preventDefault();
-    status.style.color = '#34444F';
+    status.style.color = '#BDBDB9';
     status.textContent = 'Sending your enquiry…';
     try {
       const res = await fetch(form.action, { method: 'POST', body: new FormData(form), headers: { 'Accept': 'application/json' } });
-      if (res.ok) { form.reset(); status.textContent = "Enquiry sent. We'll reply within one working day."; }
-      else { status.style.color = '#A33A2B'; status.textContent = 'Your enquiry didn’t send. Check your details and try again, or email hello@lakesidecollective.co.uk.'; }
-    } catch { status.style.color = '#A33A2B'; status.textContent = 'Your enquiry didn’t send. Check your connection and try again, or email hello@lakesidecollective.co.uk.'; }
+      if (res.ok) { form.reset(); status.style.color = '#F3F3F1'; status.textContent = "Enquiry sent. We'll reply within one working day."; }
+      else { status.style.color = '#E58B7B'; status.textContent = 'Your enquiry didn’t send. Check your details and try again, or email hello@lakesidecollective.co.uk.'; }
+    } catch { status.style.color = '#E58B7B'; status.textContent = 'Your enquiry didn’t send. Check your connection and try again, or email hello@lakesidecollective.co.uk.'; }
   });
 </script>
 </body>
