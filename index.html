@@ -74,13 +74,6 @@
   .phone{position:relative;width:290px;height:520px;background:#0C0C0C;border-radius:44px 44px 0 0;padding:11px 11px 0;box-shadow:0 0 0 1px #2C2C2C,0 30px 80px rgba(0,0,0,.6)}
   .screen{height:100%;background:#FAFAF8;border-radius:34px 34px 0 0;overflow:hidden;color:#14191D;position:relative}
   .notch{position:absolute;top:10px;left:50%;transform:translateX(-50%);width:90px;height:24px;border-radius:20px;background:#0C0C0C;z-index:3}
-  .site-top{background:#22292F;color:#fff;padding:118px 20px 22px}
-  .site-top small{font-size:.68rem;opacity:.75;display:block;margin-bottom:6px}
-  .site-top strong{font:500 1.4rem/1.08 var(--sans);letter-spacing:-.025em;display:block;margin-bottom:14px}
-  .call{display:flex;align-items:center;justify-content:center;gap:8px;background:var(--brass);color:#14191D;font-weight:500;font-size:.85rem;border-radius:999px;padding:11px}
-  .site-body{padding:14px 20px}
-  .site-body .row{display:flex;justify-content:space-between;font-size:.8rem;padding:10px 0;border-bottom:1px solid #E6E6E2}
-  .site-body .row span:last-child{color:#7A7F80}
   .toast{position:absolute;top:44px;left:10px;right:10px;z-index:4;background:rgba(10,10,10,.92);color:#fff;border-radius:16px;padding:12px 14px;display:flex;gap:11px;align-items:flex-start;font-size:.8rem;line-height:1.35;backdrop-filter:blur(8px);animation:drop .7s cubic-bezier(.2,.9,.25,1.12) 1.1s both}
   .toast .ico{flex:none;width:30px;height:30px;border-radius:9px;background:#fff;display:grid;place-items:center}
   .toast b{display:block;font-weight:500;margin-bottom:1px}
@@ -407,6 +400,43 @@
   .d-rooms b{display:block;font-weight:500;font-size:1em;margin-bottom:.2em}
   .d-rooms span{font-size:.76em;color:#5C6A70}
   .d-foot{display:flex;justify-content:center;gap:2.4em;padding:1em;border-top:1px solid #E3EBEE;font-size:.8em;color:#5C6A70}
+  /* hero phone: realistic mobile site */
+  .screen{font-size:13px;display:flex;flex-direction:column;font-family:var(--sans)}
+  .screen svg{display:block}
+  .ps-status{display:flex;justify-content:space-between;align-items:center;padding:13px 24px 0 26px;height:44px;font-size:.92em;font-weight:600;color:#fff;background:#121A20;position:relative;z-index:2}
+  .ps-ic{display:flex;gap:5px;align-items:center}
+  .ps-ic svg{height:10px;width:auto;fill:#fff}
+  .ps-head{display:flex;justify-content:space-between;align-items:center;padding:10px 16px 12px;background:#121A20;color:#fff}
+  .ps-head b{display:flex;align-items:center;gap:6px;font-weight:600;font-size:1.02em;letter-spacing:-.02em}
+  .ps-head b svg{width:15px;height:15px;fill:#2F6FA3;stroke:#7FB3DC;stroke-width:1.4}
+  .ps-head b i{font-style:normal;font-weight:400;color:#93A0AA;margin-left:2px}
+  .ps-burger{display:grid;gap:3.5px;width:18px}
+  .ps-burger i{height:1.6px;background:#fff;border-radius:2px}
+  .ps-hero{position:relative;height:200px;overflow:hidden;flex:none}
+  .ps-photo{position:absolute;inset:0;width:100%;height:100%}
+  .ps-copy{position:absolute;left:16px;right:16px;bottom:14px;color:#fff}
+  .ps-copy small{display:block;font-size:.78em;color:#D7DEE3;margin-bottom:5px}
+  .ps-copy strong{display:block;font-weight:600;font-size:1.55em;line-height:1.05;letter-spacing:-.035em}
+  .ps-trust{display:grid;grid-template-columns:repeat(3,1fr);background:#fff;border-bottom:1px solid #ECE8E1}
+  .ps-trust span{display:flex;flex-direction:column;align-items:center;gap:4px;padding:10px 4px;font-size:.74em;font-weight:500;color:#1C2731;border-right:1px solid #F0ECE5}
+  .ps-trust span:last-child{border-right:0}
+  .ps-trust svg{width:16px;height:16px;fill:none;stroke:#2F6FA3;stroke-width:1.7;stroke-linecap:round;stroke-linejoin:round}
+  .ps-list{background:#F6F3ED;padding:6px 14px;flex:1}
+  .ps-list > div{display:flex;align-items:center;gap:11px;padding:9px 0;border-bottom:1px solid #E6E0D5}
+  .ps-list > div:last-child{border-bottom:0}
+  .ps-list i{flex:none;width:32px;height:32px;border-radius:9px;background:#fff;border:1px solid #E6E0D5;display:grid;place-items:center}
+  .ps-list i svg{width:16px;height:16px;fill:none;stroke:#1C2731;stroke-width:1.6;stroke-linecap:round;stroke-linejoin:round}
+  .ps-list span{flex:1}
+  .ps-list b{display:block;font-weight:600;font-size:.95em;color:#1C2731}
+  .ps-list em{font-style:normal;font-size:.78em;color:#6A7178}
+  .ps-list u{text-decoration:none;color:#9AA1A6;font-size:1.3em}
+  .ps-bar{display:grid;grid-template-columns:1fr 1fr;gap:8px;padding:10px 12px 16px;background:#fff;border-top:1px solid #ECE8E1;flex:none}
+  .ps-bar span{display:flex;align-items:center;justify-content:center;gap:6px;border-radius:999px;padding:10px;font-weight:600;font-size:.9em}
+  .ps-call{background:var(--brass);color:#14191D}
+  .ps-call svg{width:13px;height:13px;fill:none;stroke:#14191D;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+  .ps-book{background:#121A20;color:#fff}
+  .toast{top:48px}
+  @media (max-width:900px){.screen{font-size:11.5px}.ps-hero{height:160px}.ps-status{height:40px}}
 </style>
 </head>
 <body id="top">
@@ -497,22 +527,65 @@
           <div class="phone">
             <div class="screen">
               <div class="notch"></div>
+              <div class="ps-status"><span>9:41</span><span class="ps-ic"><svg viewBox="0 0 18 12"><rect x="0" y="8" width="3" height="4" rx=".6"/><rect x="5" y="5.5" width="3" height="6.5" rx=".6"/><rect x="10" y="3" width="3" height="9" rx=".6"/><rect x="15" y="0" width="3" height="12" rx=".6"/></svg><svg viewBox="0 0 26 12"><rect x=".5" y=".5" width="22" height="11" rx="3" fill="none" stroke="currentColor"/><rect x="2" y="2" width="16" height="8" rx="1.8"/><rect x="23.5" y="4" width="2" height="4" rx="1"/></svg></span></div>
               <div class="toast">
                 <div class="ico"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="#000" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 4h16v12H5.2L4 17.2V4z"/></svg></div>
                 <div><b>New enquiry</b><span>Boiler service in Kendal. Free Thursday?</span></div>
               </div>
-              <div class="site-top">
-                <small>Gas Safe registered</small>
-                <strong>Pennine Plumbing &amp; Heating</strong>
-                <div class="call">
-                  <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="#14191D" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1.9.4 1.8.7 2.7a2 2 0 0 1-.5 2.1L8 9.8a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.7.7a2 2 0 0 1 1.7 2z"/></svg>
-                  Tap to call
+              <div class="ps-head"><b><svg viewBox="0 0 24 24"><path d="M12 3c3 4 6 7.2 6 10.5A6 6 0 0 1 6 13.5C6 10.2 9 7 12 3z"/></svg>Pennine<i>Plumbing &amp; Heating</i></b><span class="ps-burger"><i></i><i></i><i></i></span></div>
+              <div class="ps-hero">
+                <svg class="ps-photo" viewBox="0 0 300 230" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
+                  <defs>
+                    <linearGradient id="pwall" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#E9E6E0"/><stop offset="1" stop-color="#C9C5BC"/></linearGradient>
+                    <pattern id="ptile" width="30" height="15" patternUnits="userSpaceOnUse"><rect width="30" height="15" fill="none" stroke="#B9B4AA" stroke-width=".6"/></pattern>
+                    <linearGradient id="pboiler" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#FFFFFF"/><stop offset=".7" stop-color="#F1F1EE"/><stop offset="1" stop-color="#D9D8D3"/></linearGradient>
+                    <linearGradient id="pcopper" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#8A4E2A"/><stop offset=".45" stop-color="#E0A06E"/><stop offset="1" stop-color="#9A5A33"/></linearGradient>
+                    <radialGradient id="plight" cx=".9" cy=".1" r=".9"><stop offset="0" stop-color="#FFF4DC" stop-opacity=".75"/><stop offset="1" stop-color="#FFF4DC" stop-opacity="0"/></radialGradient>
+                    <linearGradient id="pfade" x1="0" y1="0" x2="0" y2="1"><stop offset=".25" stop-color="#0E1419" stop-opacity="0"/><stop offset="1" stop-color="#0E1419" stop-opacity=".92"/></linearGradient>
+                    <filter id="pblur"><feGaussianBlur stdDeviation="1.6"/></filter>
+                    <filter id="pgrain" x="0" y="0" width="100%" height="100%"><feTurbulence type="fractalNoise" baseFrequency=".9" numOctaves="2" seed="5"/><feColorMatrix values="0 0 0 0 .5  0 0 0 0 .5  0 0 0 0 .5  0 0 0 .5 0"/></filter>
+                  </defs>
+                  <rect width="300" height="230" fill="url(#pwall)"/>
+                  <rect width="300" height="230" fill="url(#ptile)" opacity=".8"/>
+                  <rect width="300" height="230" fill="url(#plight)"/>
+                  <!-- boiler shadow -->
+                  <rect x="118" y="30" width="96" height="128" rx="9" fill="#000" opacity=".22" filter="url(#pblur)"/>
+                  <!-- boiler -->
+                  <rect x="112" y="22" width="96" height="128" rx="9" fill="url(#pboiler)"/>
+                  <rect x="112" y="22" width="96" height="128" rx="9" fill="none" stroke="#CFCDC6" stroke-width=".8"/>
+                  <rect x="140" y="104" width="40" height="15" rx="3" fill="#1B2228"/>
+                  <text x="160" y="115" text-anchor="middle" font-family="Geist, Arial, sans-serif" font-size="8.5" fill="#7FD3A0">55°C</text>
+                  <circle cx="129" cy="112" r="4" fill="#E3E2DD" stroke="#C9C7C0" stroke-width=".6"/>
+                  <circle cx="191" cy="112" r="4" fill="#E3E2DD" stroke="#C9C7C0" stroke-width=".6"/>
+                  <rect x="122" y="136" width="76" height="6" rx="3" fill="#E6E5E0"/>
+                  <!-- pipes -->
+                  <rect x="128" y="150" width="5" height="80" fill="url(#pcopper)"/>
+                  <rect x="144" y="150" width="5" height="80" fill="url(#pcopper)"/>
+                  <rect x="171" y="150" width="5" height="80" fill="url(#pcopper)"/>
+                  <rect x="187" y="150" width="5" height="80" fill="url(#pcopper)"/>
+                  <rect x="141" y="176" width="11" height="7" rx="1.5" fill="#B9B9B5"/>
+                  <rect x="168" y="186" width="11" height="7" rx="1.5" fill="#B9B9B5"/>
+                  <!-- worktop + kettle hint -->
+                  <rect x="0" y="198" width="300" height="32" fill="#2B2F33"/>
+                  <rect x="0" y="198" width="300" height="3" fill="#4A4F55"/>
+                  <rect x="22" y="168" width="34" height="30" rx="6" fill="#2F3A44" filter="url(#pblur)" opacity=".85"/>
+                  <rect x="250" y="150" width="40" height="48" rx="4" fill="#5B6B54" filter="url(#pblur)" opacity=".7"/>
+                  <rect width="300" height="230" fill="url(#pfade)"/>
+                  <rect width="300" height="230" filter="url(#pgrain)" opacity=".08"/>
+                </svg>
+                <div class="ps-copy">
+                  <small>Kendal and the South Lakes</small>
+                  <strong>Boiler broken? We'll be there today.</strong>
                 </div>
               </div>
-              <div class="site-body">
-                <div class="row"><span>Boiler repairs</span><span>Same week</span></div>
-                <div class="row"><span>Bathroom fitting</span><span>Free quote</span></div>
-                <div class="row"><span>Areas covered</span><span>Cumbria</span></div>
+              <div class="ps-trust"><span><svg viewBox="0 0 24 24"><path d="M12 3 4 6v6c0 4.5 3.4 8.2 8 9 4.6-.8 8-4.5 8-9V6z"/><path d="m9 12 2 2 4-4"/></svg>Gas Safe</span><span><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="8"/><path d="M12 8v4l3 2"/></svg>Same day</span><span><svg viewBox="0 0 24 24"><path d="M6 4h12v16l-6-3-6 3z"/></svg>Fixed prices</span></div>
+              <div class="ps-list">
+                <div><i><svg viewBox="0 0 24 24"><rect x="6" y="3" width="12" height="18" rx="2"/><circle cx="12" cy="10" r="2.5"/></svg></i><span><b>Boiler repairs</b><em>Same-day call-outs</em></span><u>›</u></div>
+                <div><i><svg viewBox="0 0 24 24"><path d="M12 3c3 4 6 7.2 6 10.5A6 6 0 0 1 6 13.5C6 10.2 9 7 12 3z"/></svg></i><span><b>Leaks and repairs</b><em>Fast, tidy fixes</em></span><u>›</u></div>
+              </div>
+              <div class="ps-bar">
+                <span class="ps-call"><svg viewBox="0 0 24 24"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1.9.4 1.8.7 2.7a2 2 0 0 1-.5 2.1L8 9.8a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.7.7a2 2 0 0 1 1.7 2z"/></svg>Call now</span>
+                <span class="ps-book">Book online</span>
               </div>
             </div>
           </div>
